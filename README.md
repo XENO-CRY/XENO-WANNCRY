@@ -7,7 +7,7 @@
 - **More coming soon...**
 
 ### 👤 Team:
-- Owner: @XenoWannCry
+- Owner: XENO-CRY
 
 ### ⚠️ Disclaimer:
 For educational purpose only.
